@@ -1,0 +1,20 @@
+  // con parametros
+   @mixin grilla ($colum, $row) {
+    grid-template-columns: $colum;
+    grid-template-rows: $row;
+
+    }
+
+  // sin parametros
+   @mixin flex {
+     display: flex;
+      justify-content:space-between;
+      align-items: center ;
+   }
+  //con/sin
+  @mixin imagen($width)
+  {
+    width: $width;
+    height: 1000px;
+    object-fit: cover;
+  }

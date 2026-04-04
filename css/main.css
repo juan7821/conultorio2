@@ -1,0 +1,23 @@
+/* Error: Missing argument $colum.
+ *   ,--> sass\pages\_home.scss
+ * 24|     @include grilla ();
+ *   |     ^^^^^^^^^^^^^^^^^^ invocation
+ *   '
+ *   ,--> sass\utilities\_mixin.scss
+ * 2 |    @mixin grilla ($colum, $row) {
+ *   |           ===================== declaration
+ *   '
+ *   sass\pages\_home.scss 24:5  grilla()
+ *   sass\pages\_home.scss 24:5  @use
+ *   sass\style.scss 4:1         root stylesheet */
+
+body:before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+    "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: Missing argument $colum.\a   \250c \2500 \2500 > sass\\pages\\_home.scss\a 24\2502      @include grilla ();\d\a   \2502      ^^^^^^^^^^^^^^^^^^ invocation\a   \2575 \a   \250c \2500 \2500 > sass\\utilities\\_mixin.scss\a 2 \2502     @mixin grilla ($colum, $row) {\d\a   \2502            \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501  declaration\a   \2575 \a   sass\\pages\\_home.scss 24:5  grilla()\a   sass\\pages\\_home.scss 24:5  @use\a   sass\\style.scss 4:1         root stylesheet";
+}

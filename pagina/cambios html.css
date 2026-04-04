@@ -1,0 +1,122 @@
+/* reset */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* estilos de header*/
+header{
+    background-color: black;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif ;
+    font-size: 1em;
+    color: whitesmoke;
+    padding: 3em;
+    justify-content:space-between;
+    align-items: center ;
+    height: 7em;
+
+   
+}
+header nav ul{
+    color:white;
+    list-style: none;
+    display: flex;
+    gap: 90px;
+    font-weight: 800;
+    padding-right: 2em;
+}
+
+ a{
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: 300;
+ }
+ /*  estilos de main */
+ main{
+   background-color: grey;
+ }
+
+ main h2{
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   
+ }
+
+  main h4{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ h5{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    justify-content: center;
+ }
+ p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ .bg-black li a:hover{
+   background-color: darkgray;
+
+ }
+ 
+ .bg-black li a{
+   color: whitesmoke;
+ }
+ 
+ .container{
+   width: fit-content;
+   max-width: 1000px;
+   min-width: 320px;
+   margin: auto;
+ }
+ 
+ .imgimagen-odontologia-conservadora {
+   width: 100%;
+ }
+ main div img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   align-content: center;
+   padding: 1em;
+   
+ }
+ 
+ 
+ 
+
+ /* mq tablet */
+ @media (min-width: 768px){
+    main{
+      grid-template-columns:repeat();
+      grid-template-rows: repeat();
+       
+      
+  }
+
+    main .img-periodoncia{
+      grid-column: spam 2;
+    }
+ }
+ footer{
+   background-color: darkgray;
+   padding: 4em;
+ }
+ footer div  .items{
+   display: flex;
+   align-content: center;
+   justify-content: space-between;
+   object-fit: cover;
+ }
+      

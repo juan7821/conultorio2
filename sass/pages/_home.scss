@@ -1,0 +1,52 @@
+ //variables
+ @use "../utilities/variables" as *;
+ //mixin
+ @use "../utilities/mixin" as *;
+
+  /* estilos de header*/
+
+  header{
+    color: $color-tipografia;
+    @include flex;
+    padding-right: 3em;
+    nav{
+        ul{ list-style: none;
+    display: flex;
+    gap: 90px;
+
+        }
+    }
+  }
+
+  /*estilos de main*/
+  main{
+    display: flex;
+    @include grilla ();
+    justify-content: center;
+    align-items: flex-end;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    div{
+        img{
+            @include img(100%)
+        }
+    }
+  }
+  
+  /* estilos de body*/
+  body{
+    font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+    white-space: pre;
+  display: block;
+   padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  }
+
+/* estilos de footer*/
+  footer{
+     background-color: $color-tipografia;
+   padding: 4em;
+  }
+
